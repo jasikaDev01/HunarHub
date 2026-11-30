@@ -1,0 +1,444 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HunarHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>HunarHub</h1>
+
+        
+<nav>
+    <a href="index.html">Home</a>
+    <a href="#entrepreneurs">Explore</a>
+    <a href="dashboard-selection.html">Entrepreneur</a>
+    <a href="orders.html">My Orders</a>
+    <a href="my-requests.html">My Requests</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+</nav>
+
+    </header>
+
+    <main>
+
+        <!-- Welcome Section -->
+        <section class="hero">
+
+            <h2>Discover Local Talent, Support Local Dreams</h2>
+
+            <p>
+                Connect with skilled local entrepreneurs, explore handmade
+                products, and discover trusted services in your community.
+            </p>
+
+            <a href="#explore" class="hero-btn">Explore Services</a>
+
+        </section>
+
+        <!-- Explore Local Entrepreneurs Section -->
+        <section id="explore" class="explore-section">
+
+            <h2>Explore Local Talent</h2>
+
+            <p class="section-description">
+                Discover skilled professionals and talented creators in your community.
+            </p>
+
+            <div class="category-container">
+
+                <!-- Cobbler Category -->
+                <a href="#entrepreneurs" class="category-card" data-category="Cobbler">
+                    <h3>Cobbler</h3>
+                    <p>
+                        Find skilled professionals for shoe repair and related services.
+                    </p>
+                </a>
+
+                <!-- Potter Category -->
+                <a href="#entrepreneurs" class="category-card" data-category="Potter">
+                    <h3>Potter</h3>
+                    <p>
+                        Explore traditional pottery and handmade clay products.
+                    </p>
+                </a>
+
+                <!-- Tailor Category -->
+                <a href="#entrepreneurs" class="category-card" data-category="Tailor">
+                    <h3>Tailor</h3>
+                    <p>
+                        Find tailoring, stitching and clothing alteration services.
+                    </p>
+                </a>
+
+                <!-- Artisan Category -->
+                <a href="#entrepreneurs" class="category-card" data-category="Artisan">
+                    <h3>Artisan</h3>
+                    <p>
+                        Discover handmade crafts and traditional artistic creations.
+                    </p>
+                </a>
+
+                <!-- Small Vendor Category -->
+                <a href="#entrepreneurs" class="category-card" data-category="Small Vendor">
+                    <h3>Small Vendor</h3>
+                    <p>
+                        Explore products offered by local small-scale sellers.
+                    </p>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Featured Entrepreneurs Section -->
+        <section id="entrepreneurs" class="entrepreneurs-section">
+
+            <!-- Search and Filters -->
+            <div class="search-filter-section">
+
+                <!-- Main Search Bar -->
+                <div class="main-search">
+
+                    <label for="searchInput">Search Entrepreneurs</label>
+
+                    <div class="search-box">
+
+                        <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search by name, skill or category..."
+                        >
+
+                        <button type="button" id="searchButton">
+                            Search
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Additional Filters -->
+                <div class="filter-section">
+
+                    <h3>Refine Your Results</h3>
+
+                    <div class="filter-options">
+
+                        <!-- Location Filter -->
+                        <div class="filter-field">
+
+                            <label for="locationInput">Location</label>
+
+                            <select id="locationInput">
+                                <option value="">All Locations</option>
+                                <option value="Local Area">Local Area</option>
+                            </select>
+
+                        </div>
+
+                        <!-- Price Filter -->
+                        <div class="filter-field">
+
+                            <label for="priceInput">Maximum Price</label>
+
+                            <select id="priceInput">
+                                <option value="">Any Price</option>
+                                <option value="100">Up to ₹100</option>
+                                <option value="200">Up to ₹200</option>
+                                <option value="500">Up to ₹500</option>
+                                <option value="1000">Up to ₹1000</option>
+                            </select>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <h2>Meet Our Local Entrepreneurs</h2>
+
+            <p class="section-description">
+                Discover skilled professionals and explore their services.
+            </p>
+
+            <div class="entrepreneur-container">
+
+                <!-- Tailor Card -->
+                <a href="profile.html?id=gurpreet"
+                   class="entrepreneur-card"
+                   data-category="Tailor"
+                   data-location="Local Area"
+                   data-price="500">
+
+                    <img src="images/gurpreetTailor.webp" alt="Tailor working on clothes">
+
+                    <h3>Gurpreet Tailors</h3>
+
+                    <p><strong>Category:</strong> Tailor</p>
+                    <p><strong>Skills:</strong> Stitching and Clothing Alteration</p>
+                    <p><strong>Service:</strong> Suit Stitching</p>
+                    <p><strong>Experience:</strong> Sample information</p>
+                    <p><strong>Location:</strong> Local Area</p>
+                    <p><strong>Starting Price:</strong> ₹500</p>
+
+                </a>
+
+                <!-- Cobbler Card -->
+                <a href="profile.html?id=ravi"
+                   class="entrepreneur-card"
+                   data-category="Cobbler"
+                   data-location="Local Area"
+                   data-price="100">
+
+                    <img src="images/Cobbler.webp" alt="Cobbler repairing a shoe">
+
+                    <h3>Ravi Shoe Repair</h3>
+
+                    <p><strong>Category:</strong> Cobbler</p>
+                    <p><strong>Skills:</strong> Shoe Repair and Basic Shoe Care</p>
+                    <p><strong>Service:</strong> Shoe Repair</p>
+                    <p><strong>Experience:</strong> Sample information</p>
+                    <p><strong>Location:</strong> Local Area</p>
+                    <p><strong>Starting Price:</strong> ₹100</p>
+
+                </a>
+
+                <!-- Potter Card -->
+                <a href="profile.html?id=meera"
+                   class="entrepreneur-card"
+                   data-category="Potter"
+                   data-location="Local Area"
+                   data-price="150">
+
+                    <img src="images/potter.webp" alt="Potter making clay pots">
+
+                    <h3>Meera Pottery</h3>
+
+                    <p><strong>Category:</strong> Potter</p>
+                    <p><strong>Skills:</strong> Pottery and Clay Craft</p>
+                    <p><strong>Product:</strong> Handmade Clay Pots</p>
+                    <p><strong>Experience:</strong> Sample information</p>
+                    <p><strong>Location:</strong> Local Area</p>
+                    <p><strong>Starting Price:</strong> ₹150</p>
+
+                </a>
+
+
+                <!-- Artisan Card -->
+                <a href="profile.html?id=asha"
+                   class="entrepreneur-card"
+                   data-category="Artisan"
+                   data-location="Local Area"
+                   data-price="200">
+
+                    <img src="images/potteryBowl.webp" alt="Handmade artisan crafts">
+
+                    <h3>Asha Handicrafts</h3>
+
+                    <p><strong>Category:</strong> Artisan</p>
+                    <p><strong>Skills:</strong> Handmade Crafts and Decoration</p>
+                    <p><strong>Service:</strong> Handmade Decorative Crafts</p>
+                    <p><strong>Experience:</strong> Sample information</p>
+                    <p><strong>Location:</strong> Local Area</p>
+                    <p><strong>Starting Price:</strong> ₹200</p>
+
+                </a>
+
+                <!-- Small Vendor Card -->
+                <a href="profile.html?id=raj"
+                   class="entrepreneur-card"
+                   data-category="Small Vendor"
+                   data-location="Local Area"
+                   data-price="100">
+
+                    <img src="images/ClayVase.jpg" alt="Local handmade products">
+
+                    <h3>Raj Local Store</h3>
+
+                    <p><strong>Category:</strong> Small Vendor</p>
+                    <p><strong>Skills:</strong> Local Product Selling</p>
+                    <p><strong>Service:</strong> Local Handmade Products</p>
+                    <p><strong>Experience:</strong> Sample information</p>
+                    <p><strong>Location:</strong> Local Area</p>
+                    <p><strong>Starting Price:</strong> ₹100</p>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+                <!-- Why Choose HunarHub Section -->
+        <section id="about" class="why-choose-section">
+
+            <h2>Why Choose HunarHub?</h2>
+
+            <div class="category-container">
+
+                <div class="category-card">
+                    <h3>Support Local Entrepreneurs</h3>
+                    <p>Help local skilled professionals and small businesses grow.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Discover Handmade Products</h3>
+                    <p>Explore unique products made with creativity and traditional skills.</p>
+                </div>
+
+                <div class="category-card">
+                    <h3>Easy Service Requests</h3>
+                    <p>Connect with local professionals and request their services easily.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Handmade Products Marketplace -->
+        <section id="products" class="products-section">
+
+            <h2>Featured Handmade Products</h2>
+
+            <p class="section-description">
+                Explore unique handmade products created by local entrepreneurs.
+            </p>
+
+            <div class="product-container">
+
+                <!-- Product 1 -->
+                <div class="product-card">
+
+                    <img src="images/ClayPot.jpg" alt="Handmade Clay Pot">
+
+                    <div class="product-details">
+
+                        <h3>Handmade Clay Pot</h3>
+
+                        <p>
+                            A traditional clay pot carefully crafted by a local potter.
+                        </p>
+
+                        <p class="product-price">₹150</p>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='product.html?id=claypot'">
+                        View Product
+                        </button>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='feedback.html'">
+                        Leave a Review
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+
+                    <img src="images/ClayVase.jpg" alt="Decorative Clay Vase">
+
+                    <div class="product-details">
+
+                        <h3>Decorative Clay Vase</h3>
+
+                        <p>
+                            A handmade decorative vase created using traditional pottery skills.
+                        </p>
+
+                        <p class="product-price">₹250</p>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='product.html?id=clayvase'">
+                        View Product
+                        </button>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='feedback.html'">
+                        Leave a Review
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+
+                    <img src="images/potteryBowl.webp" alt="Handmade Pottery Bowl">
+
+                    <div class="product-details">
+
+                        <h3>Handmade Pottery Bowl</h3>
+
+                        <p>
+                            A beautifully crafted pottery bowl made by a local artisan.
+                        </p>
+
+                        <p class="product-price">₹200</p>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='product.html?id=potterybowl'">
+                        View Product
+                        </button>
+
+                        <button type="button" class="product-button"
+                        onclick="window.location.href='feedback.html'">
+                        Leave a Review
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+        <!-- Website Footer -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h3>About HunarHub</h3>
+                <p>HunarHub connects customers with talented local entrepreneurs and handmade products.</p>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p>Connect with local entrepreneurs through HunarHub.</p>
+            </div>
+
+            <div>
+                <h3>Help</h3>
+                <p>Explore our categories, discover products and submit service requests easily.</p>
+            </div>
+
+        </div>
+
+        <p>© 2026 HunarHub. All Rights Reserved.</p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

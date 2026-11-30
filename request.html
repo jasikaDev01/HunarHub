@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Request Service - HunarHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>HunarHub</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#explore">Explore</a>
+        </nav>
+    </header>
+
+    <!-- Service Request Section -->
+    <main>
+
+        <section class="request-section">
+
+            <h2>Request a Service</h2>
+
+            <p class="request-description">
+                Fill in the details below to send a service request
+                to the entrepreneur.
+            </p>
+
+            <!-- Entrepreneur Information -->
+<div class="entrepreneur-info">
+
+    <h3>Service Provider</h3>
+
+    <p id="entrepreneurName"></p>
+
+    <p id="entrepreneurCategory"></p>
+
+    <p id="entrepreneurService"></p>
+
+</div>
+
+            <form id="requestForm">
+
+                <label for="customerName">Your Name</label>
+                <input type="text" id="customerName"
+                       placeholder="Enter your name" required>
+
+                <label for="customerContact">Contact Number</label>
+                <input type="tel" id="customerContact"
+                       placeholder="Enter your contact number" required>
+
+                <label for="serviceName">Service Required</label>
+                <input type="text" id="serviceName"
+                       placeholder="Enter the service you need" required>
+
+                <label for="serviceDetails">Describe Your Requirement</label>
+                <textarea id="serviceDetails"
+                          placeholder="Describe what you need..."
+                          rows="5" required></textarea>
+
+                <label for="requestDate">Preferred Date</label>
+                <input type="date" id="requestDate" required>
+
+                <button type="submit">Submit Request</button>
+
+            </form>
+
+        </section>
+
+        <!-- Success Popup -->
+<div class="success-popup" id="successPopup">
+
+    <div class="success-popup-content">
+
+        <div class="success-icon">✓</div>
+
+        <h2>Request Submitted!</h2>
+
+        <p id="successMessage"></p>
+
+
+        <button id="closePopup">Done</button>
+
+    </div>
+
+</div>
+
+    </main>
+
+    <script src="request.js"></script>
+
+</body>
+
+</html>

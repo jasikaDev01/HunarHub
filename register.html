@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Registration - HunarHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>HunarHub</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#explore">Explore</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <!-- Registration Section -->
+    <main>
+
+        <section class="register-section">
+
+            <h2>Create Your Account</h2>
+
+            <p>Join HunarHub and connect with local entrepreneurs.</p>
+
+            <form id="registerForm">
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName"
+                       placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="phone">Contact Number</label>
+                <input type="tel" id="phone"
+                       placeholder="Enter your contact number" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password"
+                       placeholder="Create a password" required>
+
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword"
+                       placeholder="Confirm your password" required>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <p class="login-link">
+                Already have an account?
+                <a href="login.html">Login here</a>
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="register.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Place Order - HunarHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HunarHub</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="order-section">
+
+            <div class="order-card">
+
+                <h2>Place Your Order</h2>
+
+                <div class="order-product-info">
+                    <h3 id="orderProductName">Product Name</h3>
+                    <p id="orderProductPrice">Price</p>
+                </div>
+
+                <form id="orderForm">
+
+                    <label for="customerName">Your Name</label>
+                    <input type="text" id="customerName" required>
+
+                    <label for="customerPhone">Phone Number</label>
+                    <input type="tel" id="customerPhone" required>
+
+                    <label for="customerAddress">Delivery Address</label>
+                    <textarea id="customerAddress" rows="4" required></textarea>
+
+                    <button type="submit" class="hero-btn">
+                        Confirm Order
+                    </button>
+
+                </form>
+
+                <p id="orderMessage"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="order.js"></script>
+
+</body>
+</html>

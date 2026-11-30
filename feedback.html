@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Feedback - HunarHub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>HunarHub</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="feedback-section">
+
+            <div class="feedback-card">
+
+                <h2>Share Your Feedback</h2>
+
+                <form id="feedbackForm">
+
+                    <label for="customerName">Your Name</label>
+                    <input type="text" id="customerName" required>
+
+                    <label for="itemName">Product / Service Name</label>
+                    <input type="text" id="itemName" required>
+
+                    <label>Rate Your Experience</label>
+
+                    <div class="rating-stars">
+
+                        <input type="radio" name="rating" id="star5" value="5" required>
+                        <label for="star5">★</label>
+
+                        <input type="radio" name="rating" id="star4" value="4">
+                        <label for="star4">★</label>
+
+                        <input type="radio" name="rating" id="star3" value="3">
+                        <label for="star3">★</label>
+
+                        <input type="radio" name="rating" id="star2" value="2">
+                        <label for="star2">★</label>
+
+                        <input type="radio" name="rating" id="star1" value="1">
+                        <label for="star1">★</label>
+
+                    </div>
+
+                    <label for="feedbackText">Your Feedback</label>
+                    <textarea id="feedbackText" rows="5" required></textarea>
+
+                    <button type="submit" class="hero-btn">
+                        Submit Feedback
+                    </button>
+
+                </form>
+
+                <p id="feedbackMessage"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="feedback.js"></script>
+
+</body>
+</html>
